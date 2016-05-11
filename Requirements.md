@@ -1,0 +1,13 @@
+## User Stories
+
+As an apartment seeker, I want to access all listings I'm interested and the information I've collected on them in one place.
+
+As an apartment seeker, when I'm visiting apartments I want take notes on the fly and remember to gather all information important to me.
+
+As an apartment seeker, I should be able to view the most crucial information about apartments at a glance. This information includes
+* Location on the map
+* Price
+* Size
+* Commute
+
+As an apartment seeker, I want to be able to compare all the apartments I'm considering.
