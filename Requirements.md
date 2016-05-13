@@ -4,6 +4,8 @@ As an apartment seeker, I want to access all listings I'm interested and the inf
 
 As an apartment seeker, when I'm visiting apartments I want take notes on the fly and remember to gather all information important to me.
 
+![notes](https://cloud.githubusercontent.com/assets/5498027/15237090/e08d1d4a-1898-11e6-98d8-df3600044fd5.png)
+
 As an apartment seeker, I should be able to view the most crucial information about apartments at a glance. This information includes
 * Location on the map
 * Price
