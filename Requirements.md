@@ -9,5 +9,6 @@ As an apartment seeker, I should be able to view the most crucial information ab
 * Price
 * Size
 * Commute
+![map](https://cloud.githubusercontent.com/assets/5498027/15236868/0969f104-1897-11e6-949f-bba15de4c5e9.png)
 
 As an apartment seeker, I want to be able to compare all the apartments I'm considering.
