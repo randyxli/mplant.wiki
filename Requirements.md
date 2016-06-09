@@ -22,6 +22,6 @@ A data import tool to get basic listing info would be nice.
 
 ### Tier 3
 
-When visiting apartments I also want to create floor plans on the fly with measurements.
-
 As an apartment seeker, I want to associate emails and texts I sent to the landlord/agent with my saved listings.
+
+When visiting apartments I also want to create floor plans on the fly with measurements.
