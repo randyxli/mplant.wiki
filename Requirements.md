@@ -10,6 +10,8 @@ As an apartment seeker, when I'm visiting apartments I want take notes on the fl
 As an apartment seeker, I want to be able to compare all the apartments I'm considering across all the data points I collected.
 ![spreadsheet](https://cloud.githubusercontent.com/assets/5498027/15255047/ca29cf8e-1907-11e6-85b5-564d09b441ea.png)
 
+Must be able to click on a create listing button, which will pull down a drop-down, where the user can select a template they previously created.
+
 ### Tier 2
 As an apartment seeker, I should be able to view the most crucial information about apartments at a glance. This information includes
 * Location on the map
