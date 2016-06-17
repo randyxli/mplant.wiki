@@ -11,6 +11,7 @@
 
 ## User
 * create new user (should create default template)
+** test
 * modify user
 * delete user
 
